@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://b4yiuoy1m81ef"]
+
+[ext_resource type="Script" uid="uid://c1jutcf0jbuyn" path="res://scripts/pathfinder.gd" id="1_jqfsq"]
+
+[node name="Pathfinder" type="Node2D"]
+script = ExtResource("1_jqfsq")
